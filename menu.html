@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Menu | Kava Coffeeshop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Montserrat", sans-serif;
+        background-color: #fdf5ed;
+      }
+      h1,
+      h2,
+      h3,
+      .font-serif {
+        font-family: "Playfair Display", serif;
+      }
+    </style>
+  </head>
+  <body class="text-[#3D2B1F]">
+    <nav class="bg-[#FDF5ED] relative z-[100]">
+      <div
+        class="flex justify-between items-center px-8 py-2 max-w-7xl mx-auto"
+      >
+        <a href="index.html" class="flex items-center">
+          <img src="img/kava logo.png" alt="Kava Logo" class="h-20 w-auto" />
+        </a>
+
+        <ul
+          class="hidden md:flex gap-8 text-xs font-semibold uppercase tracking-[0.2em]"
+        >
+          <li>
+            <a href="index.html" class="hover:text-[#6F4E37] transition"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a href="menu.html" class="hover:text-[#6F4E37] transition">Menu</a>
+          </li>
+          <li>
+            <a href="experience.html" class="hover:text-[#6F4E37] transition"
+              >Experience</a
+            >
+          </li>
+        </ul>
+
+        <button
+          class="hidden md:block bg-[#3D2B1F] text-white px-7 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider hover:bg-[#5A3E2B] transition"
+        >
+          Visit Us
+        </button>
+
+        <button
+          id="menu-btn"
+          class="md:hidden text-[#3D2B1F] focus:outline-none"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-8 w-8"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white absolute w-full left-0 shadow-xl border-b border-gray-100"
+      >
+        <ul
+          class="flex flex-col items-center gap-6 py-10 text-xs font-semibold uppercase tracking-[0.2em]"
+        >
+          <li><a href="index.html" class="hover:text-[#6F4E37]">Home</a></li>
+          <li><a href="menu.html" class="hover:text-[#6F4E37]">Menu</a></li>
+          <li>
+            <a href="experience.html" class="hover:text-[#6F4E37]"
+              >Experience</a
+            >
+          </li>
+          <li>
+            <button class="bg-[#3D2B1F] text-white px-8 py-3 rounded-full mt-4">
+              Visit Us
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
+
+    <section class="bg-[#4A3427] text-[#FDF5ED] py-20 text-center">
+      <h1 class="text-5xl md:text-7xl mb-4">Our Menu</h1>
+      <p class="text-lg opacity-80 font-light">
+        Every drink is crafted with care, every bite made fresh
+      </p>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-8 py-20">
+      <div class="mb-12">
+        <h2 class="text-4xl md:text-5xl mb-2">Signature Selection</h2>
+        <p class="text-gray-500 font-light italic">Our most loved creations</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <div
+          class="bg-[#F8F1EA] rounded-[2rem] overflow-hidden shadow-lg transition hover:shadow-2xl"
+        >
+          <img
+            src="img/cup-coffee-plate.jpg"
+            class="w-full h-64 object-cover"
+            alt="Classic Cappuccino"
+          />
+          <div class="p-8">
+            <h3 class="text-2xl mb-2">Classic Cappuccino</h3>
+            <p class="text-sm opacity-60 mb-6 font-light">
+              Velvety microfoam over rich espresso
+            </p>
+            <p class="text-xl font-bold font-serif italic">Rp.35.000</p>
+          </div>
+        </div>
+
+        <div
+          class="bg-[#F8F1EA] rounded-[2rem] overflow-hidden shadow-lg transition hover:shadow-2xl"
+        >
+          <img
+            src="img/cup-coffee-with-wisp-wheat-drawn-froth-seen-from.jpg"
+            class="w-full h-64 object-cover"
+            alt="Latte"
+          />
+          <div class="p-8">
+            <h3 class="text-2xl mb-2">Latte</h3>
+            <p class="text-sm opacity-60 mb-6 font-light">
+              Silky smooth steamed milk with a light layer of foam over rich
+              espresso
+            </p>
+            <p class="text-xl font-bold font-serif italic">Rp.35.000</p>
+          </div>
+        </div>
+
+        <div
+          class="bg-[#F8F1EA] rounded-[2rem] overflow-hidden shadow-lg transition hover:shadow-2xl"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7"
+            class="w-full h-64 object-cover"
+            alt="Matcha Latte"
+          />
+          <div class="p-8">
+            <h3 class="text-2xl mb-2">Matcha Latte</h3>
+            <p class="text-sm opacity-60 mb-6 font-light">
+              Premium Japanese matcha, creamy milk
+            </p>
+            <p class="text-xl font-bold font-serif italic">Rp.35.000</p>
+          </div>
+        </div>
+
+        <div
+          class="bg-[#F8F1EA] rounded-[2rem] overflow-hidden shadow-lg transition hover:shadow-2xl"
+        >
+          <img
+            src="img/close-up-photo-croissant-with-ham-cheese-butter-wooden-board-kitchen.jpg"
+            class="w-full h-64 object-cover"
+            alt="Butter Croissant"
+          />
+          <div class="p-8">
+            <h3 class="text-2xl mb-2">Butter Croissant</h3>
+            <p class="text-sm opacity-60 mb-6 font-light">
+              Flaky, buttery, baked fresh daily
+            </p>
+            <p class="text-xl font-bold font-serif italic">Rp.35.000</p>
+          </div>
+        </div>
+        <div
+          class="bg-[#F8F1EA] rounded-[2rem] overflow-hidden shadow-lg transition hover:shadow-2xl"
+        >
+          <img
+            src="img/cup-coffee-with-grains.jpg"
+            class="w-full h-64 object-cover"
+            alt="Butter Croissant"
+          />
+          <div class="p-8">
+            <h3 class="text-2xl mb-2">Americano</h3>
+            <p class="text-sm opacity-60 mb-6 font-light">
+              Espresso with hot water
+            </p>
+            <p class="text-xl font-bold font-serif italic">Rp.35.000</p>
+          </div>
+        </div>
+        <div
+          class="bg-[#F8F1EA] rounded-[2rem] overflow-hidden shadow-lg transition hover:shadow-2xl"
+        >
+          <img
+            src="img/beautiful-delicious-dessert-blueberries-mint.jpg"
+            class="w-full h-64 object-cover"
+            alt="Butter Croissant"
+          />
+          <div class="p-8">
+            <h3 class="text-2xl mb-2">Blueberry Muffin</h3>
+            <p class="text-sm opacity-60 mb-6 font-light">Fresh baked daily</p>
+            <p class="text-xl font-bold font-serif italic">Rp.35.000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-[#3D2B1F] text-[#FDF5ED] pt-24 pb-12 px-10">
+      <div class="max-w-[1400px] mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-16 mb-20">
+          <div class="flex flex-col items-start">
+            <img
+              src="img/kava logo.png"
+              alt="Kava Logo"
+              class="h-20 w-auto mb-2 brightness-0 invert"
+            />
+            <p class="text-sm opacity-60 leading-relaxed max-w-xs font-light">
+              Crafting perfect moments through the art of specialty coffee.
+              Visit our sanctuary for a taste of elegance.
+            </p>
+          </div>
+
+          <div class="flex flex-col md:items-center">
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-[0.2em] mb-8">
+                Navigation
+              </h4>
+              <ul class="space-y-4 text-sm opacity-70 font-light">
+                <li>
+                  <a href="#" class="hover:opacity-100 transition">Home</a>
+                </li>
+                <li>
+                  <a href="#" class="hover:opacity-100 transition">Our Menu</a>
+                </li>
+                <li>
+                  <a href="#" class="hover:opacity-100 transition"
+                    >Experience</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:opacity-100 transition">Visit Us</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-white/10 pt-5 flex flex-col md:flex-row justify-center items-center gap-6"
+        >
+          <p
+            class="text-[10px] uppercase tracking-[0.3em] opacity-40 font-bold"
+          >
+            &copy; 2026 Kava Coffeeshop. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
